@@ -1,162 +1,94 @@
 
-<!-- ================= HEADER ================= -->
+# Hi, I'm Miguel González 👋
 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:09090b,50:7c2d12,100:ff8400&text=MIGUEL%20GONZALEZ&fontColor=ffffff&fontSize=42&fontAlignY=45" width="100%" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:09090b,50:7c2d12,100:ff8400&text=MIGUEL%20GONZALEZ&fontColor=ffffff&fontSize=40&fontAlignY=40&animation=fadeIn&section=header"/>
+<p align="center">
+  <img src="./assets/avatar-pixel-profile.gif" width="180" alt="Miguel's pixel art avatar" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=FF8400&center=true&vCenter=true&width=600&lines=Software+Developer+in+Progress;SENA+%7C+ADSO;Building+Ideas+Into+Code" />
+<p align="center">
+  <strong>Software Developer in Training · SENA ADSO</strong>
+</p>
 
-</div>
-
-<!-- ================= INTRODUCTION ================= -->
-
-<table border="0">
-<tr>
-<td width="72%" valign="middle">
-
-## Hi! 👋 I'm Miguel González
-
-```yaml
-role: Software Developer in Training
-education: SENA - ADSO
-interests:
-  - Web Development
-  - Programming
-  - UI / UX
-  - Software Engineering
-currently: Learning and building projects
-```
-
-</td>
-<td width="28%" align="center">
-
-<img src="./assets/avatar-pixel-profile.gif"
-     width="190"
-     alt="Miguel Pixel Avatar"/>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <em>Learning, building and turning ideas into code.</em>
+</p>
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+## About Me
 
-<div align="center">
+I'm Miguel Ángel González, a software development student at SENA, currently pursuing the Analysis and Development of Software (ADSO) program.
 
-## 📊 GITHUB ANALYTICS
+I'm interested in understanding how technology works and using programming to build useful, creative and well-designed solutions. I enjoy the process of turning an idea into something functional, from planning its structure and logic to developing its interface.
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=Mag-Gonzalez&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=09090b&title_color=ff8400&icon_color=ff8400&text_color=e4e4e7"
-  height="165"
-  alt="GitHub Stats"
-/>
+I'm particularly interested in web development, software engineering and user interfaces. I like learning new technologies, experimenting with different approaches and improving my projects through practice.
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mag-Gonzalez&layout=compact&langs_count=6&hide_border=true&bg_color=09090b&title_color=ff8400&text_color=e4e4e7"
-  height="165"
-  alt="Most Used Languages"
-/>
+I'm still growing as a developer, and every project is an opportunity to learn something new and become better at what I do.
 
-<br/>
+## What I Do
 
-<img
-  src="https://streak-stats.demolab.com?user=Mag-Gonzalez&theme=dark&hide_border=true&background=09090b&ring=ff8400&fire=ff8400&currStreakLabel=ff8400"
-  width="75%"
-  alt="GitHub Streak"
-/>
+**Web Development**
 
-</div>
+I work on building web applications, learning how frontend and backend technologies connect to create complete experiences.
 
----
+**Programming & Problem Solving**
 
-<!-- ================= TECHNOLOGIES ================= -->
+I enjoy understanding problems, breaking them down into smaller parts and developing logical solutions through code.
 
-<div align="center">
+**User Interfaces**
 
-## ⚡ TECHNOLOGIES & TOOLS
+I care about how applications look and feel. I enjoy exploring layouts, visual organization and interactions that make a product easier to use.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,django,react,nextjs,mysql,git,github,vscode&theme=dark&perline=7" />
+**Continuous Learning**
 
-</div>
+I'm always looking to improve my knowledge, explore new tools and strengthen my development skills through practical projects.
 
----
+## Technologies & Tools
 
-<!-- ================= SOCIAL MEDIA ================= -->
+These are some of the technologies I have worked with or am currently learning:
 
-<div align="center">
+- **Frontend:** HTML, CSS, JavaScript, React, Next.js
+- **Backend:** Python, Django, Node.js, Express
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
 
-## 🌐 CONNECT WITH ME
+## Projects
 
-<a href="https://github.com/Mag-Gonzalez">
-<img src="https://img.shields.io/badge/GITHUB-09090b?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### ReserVa
 
-<!-- Add your real social links when ready -->
+A web application developed as part of my ADSO training. Its purpose is to help a restaurant manage customer reservations, organize tables and improve the reservation process.
 
-</div>
+The project has helped me explore application structure, database design, programming logic and the development of user interfaces.
 
----
+More projects and experiments will be added as I continue learning.
 
-<!-- ================= PACMAN CONTRIBUTIONS ================= -->
+## GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mag-Gonzalez&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=09090b&title_color=ff8400&icon_color=ff8400&text_color=e4e4e7" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mag-Gonzalez&layout=compact&langs_count=5&hide_border=true&bg_color=09090b&title_color=ff8400&text_color=e4e4e7" height="165" alt="Most used languages" />
+</p>
 
-## 👾 CONTRIBUTION GAME
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/pacman-contribution-graph-dark.svg">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/pacman-contribution-graph.svg">
-  <img
-    alt="Pacman contribution graph"
-    src="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/pacman-contribution-graph.svg"
-    width="100%">
-</picture>
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+</p>
 
 ---
 
-<!-- ================= SNAKE ================= -->
+<p align="center">
+  <strong>Thanks for visiting my profile!</strong>
+  <br/>
+  Always learning. Always building.
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Mag-Gonzalez">GitHub Profile</a>
+</p>
 
-## 🐍 CONTRIBUTION SNAKE
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake-dark.svg">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake.svg">
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake.svg"
-    width="100%">
-</picture>
-
-</div>
-
----
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Mag-Gonzalez&style=for-the-badge&color=ff8400&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1000&color=FF8400&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building._"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8400,50:7c2d12,100:09090b&height=100&section=footer"/>
-
-<h2>prueba</h2>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8400,50:7c2d12,100:09090b&height=90&section=footer" width="100%" />
+</p>
