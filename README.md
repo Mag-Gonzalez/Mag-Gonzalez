@@ -157,4 +157,6 @@ currently: Learning and building projects
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8400,50:7c2d12,100:09090b&height=100&section=footer"/>
 
+<h2>prueba</h2>
+
 </div>
