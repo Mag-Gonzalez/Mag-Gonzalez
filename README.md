@@ -1,92 +1,90 @@
 
-# Hi, I'm Miguel González 👋
+# ¡Hola! Soy Miguel González 👋
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:09090b,50:7c2d12,100:ff8400&text=MIGUEL%20GONZALEZ&fontColor=ffffff&fontSize=42&fontAlignY=45" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/avatar-pixel-profile.gif" width="180" alt="Miguel's pixel art avatar" />
+  <img src="./assets/avatar-pixel-profile.gif" width="180" alt="Avatar pixel art de Miguel" />
 </p>
 
 <p align="center">
-  <strong>Software Developer in Training · SENA ADSO</strong>
+  <strong>Desarrollador de software en formación · SENA ADSO</strong>
 </p>
 
 <p align="center">
-  <em>Learning, building and turning ideas into code.</em>
+  <em>Aprendiendo, creando y convirtiendo ideas en código.</em>
 </p>
 
 ---
 
-## About Me
+## Sobre mí
 
-I'm Miguel Ángel González, a software development student at SENA, currently pursuing the Analysis and Development of Software (ADSO) program.
+Soy Miguel Ángel González, estudiante de Análisis y Desarrollo de Software (ADSO) en el SENA y apasionado por la tecnología y la programación.
 
-I'm interested in understanding how technology works and using programming to build useful, creative and well-designed solutions. I enjoy the process of turning an idea into something functional, from planning its structure and logic to developing its interface.
+Me interesa comprender cómo funciona la tecnología y utilizar la programación para desarrollar soluciones útiles, creativas y bien construidas. Disfruto el proceso de convertir una idea en algo funcional, desde organizar su lógica y estructura hasta desarrollar su interfaz.
 
-I'm particularly interested in web development, software engineering and user interfaces. I like learning new technologies, experimenting with different approaches and improving my projects through practice.
+Mis principales intereses están en el desarrollo web, la programación y el diseño de interfaces. Me gusta experimentar con diferentes tecnologías, enfrentar nuevos retos y encontrar maneras de mejorar mis proyectos.
 
-I'm still growing as a developer, and every project is an opportunity to learn something new and become better at what I do.
+Me considero una persona curiosa, comprometida con su aprendizaje y con muchas ganas de seguir creciendo en el mundo del desarrollo de software. Para mí, cada proyecto es una oportunidad para adquirir conocimientos, poner a prueba mis ideas y mejorar mis habilidades.
 
-## What I Do
+## ¿En qué me destaco?
 
-**Web Development**
+**Desarrollo web**
 
-I work on building web applications, learning how frontend and backend technologies connect to create complete experiences.
+Me interesa la creación de aplicaciones web y comprender cómo se conectan el frontend y el backend para construir soluciones completas.
 
-**Programming & Problem Solving**
+**Lógica y resolución de problemas**
 
-I enjoy understanding problems, breaking them down into smaller parts and developing logical solutions through code.
+Disfruto analizar problemas, dividirlos en partes más pequeñas y encontrar soluciones mediante el pensamiento lógico y la programación.
 
-**User Interfaces**
+**Diseño de interfaces**
 
-I care about how applications look and feel. I enjoy exploring layouts, visual organization and interactions that make a product easier to use.
+Me gusta trabajar en la apariencia y organización de las aplicaciones, buscando interfaces atractivas, claras y fáciles de utilizar.
 
-**Continuous Learning**
+**Aprendizaje y adaptación**
 
-I'm always looking to improve my knowledge, explore new tools and strengthen my development skills through practical projects.
+Tengo disposición para aprender nuevas herramientas, explorar tecnologías y enfrentar desafíos que me permitan ampliar mis conocimientos.
 
-## Technologies & Tools
+## Tecnologías y herramientas
 
-These are some of the technologies I have worked with or am currently learning:
+Estas son algunas de las tecnologías con las que he trabajado o que actualmente estoy aprendiendo:
 
-- **Frontend:** HTML, CSS, JavaScript, React, Next.js
-- **Backend:** Python, Django, Node.js, Express
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, GitHub, VS Code
+- **Frontend:** HTML, CSS, JavaScript, React y Next.js.
+- **Backend:** Python, Django, Node.js y Express.
+- **Bases de datos:** MySQL y MongoDB.
+- **Herramientas:** Git, GitHub y Visual Studio Code.
 
-## Projects
+## Proyectos destacados
 
 ### ReserVa
 
-A web application developed as part of my ADSO training. Its purpose is to help a restaurant manage customer reservations, organize tables and improve the reservation process.
+Aplicación web desarrollada como parte de mi formación en ADSO. Su objetivo es facilitar la gestión de reservas de un restaurante, permitiendo organizar las mesas, administrar las reservaciones y mejorar el proceso de atención a los clientes.
 
-The project has helped me explore application structure, database design, programming logic and the development of user interfaces.
+Este proyecto me ha permitido trabajar en la estructura de una aplicación, el diseño de bases de datos, la lógica de programación y la creación de interfaces.
 
-More projects and experiments will be added as I continue learning.
-
-## GitHub Activity
+## Mi actividad en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mag-Gonzalez&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=09090b&title_color=ff8400&icon_color=ff8400&text_color=e4e4e7" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mag-Gonzalez&layout=compact&langs_count=5&hide_border=true&bg_color=09090b&title_color=ff8400&text_color=e4e4e7" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mag-Gonzalez&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=09090b&title_color=ff8400&icon_color=ff8400&text_color=e4e4e7" height="165" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mag-Gonzalez&layout=compact&langs_count=5&hide_border=true&bg_color=09090b&title_color=ff8400&text_color=e4e4e7" height="165" alt="Lenguajes más utilizados" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/Mag-Gonzalez/Mag-Gonzalez/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animación de contribuciones de GitHub" />
 </p>
 
 ---
 
 <p align="center">
-  <strong>Thanks for visiting my profile!</strong>
+  <strong>¡Gracias por visitar mi perfil!</strong>
   <br/>
-  Always learning. Always building.
+  Siempre aprendiendo, siempre creando.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mag-Gonzalez">GitHub Profile</a>
+  <a href="https://github.com/Mag-Gonzalez">Mi perfil de GitHub</a>
 </p>
 
 <p align="center">
